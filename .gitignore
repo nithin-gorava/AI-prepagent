@@ -1,0 +1,20 @@
+# Node.js
+node_modules/
+dist/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project Specific
+backend/static/*
+!backend/static/.gitkeep
